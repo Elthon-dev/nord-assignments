@@ -1,4 +1,4 @@
-﻿# Nord Assignments
+# Nord Assignments
 
 A clean, Nord-themed Windows desktop app for tracking class assignments.
 
