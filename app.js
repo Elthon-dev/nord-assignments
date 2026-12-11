@@ -1,4 +1,4 @@
-﻿/* Nord Assignments - app logic */
+/* Nord Assignments - app logic */
 (() => {
   'use strict';
 
