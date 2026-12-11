@@ -1,0 +1,56 @@
+﻿{
+  "name": "nord-assignments",
+  "version": "1.0.0",
+  "description": "A clean Nord-themed desktop app for tracking class assignments",
+  "main": "main.js",
+  "author": "Elthon-dev",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win portable nsis --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "dev.elthon.nordassignments",
+    "productName": "Nord Assignments",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "styles.css",
+      "app.js",
+      "build/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Nord-Assignments-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "Nord-Assignments-Portable-${version}.exe"
+    }
+  }
+}
+
